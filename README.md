@@ -426,9 +426,9 @@ Tumor-on-Chip-Nanoparticle-Transport-COMSOL/
 
 ### `Tumor_on_Chip_Nanoparticle_Transport_Report.pdf`
 
-Academic report containing the problem definition, governing equations, modeling assumptions, COMSOL implementation, results, interpretation, and comparison with the reference study.
+**Academic report containing the problem definition, governing equations, modeling assumptions, COMSOL implementation, results, interpretation, and comparison with the reference study.**
 
-Note: The original COMSOL .mph model is not included because the fully solved time-dependent model is approximately 100 GB. Representative simulation outputs, model configuration, governing equations, and the complete academic report are provided to document the computational workflow.
+**Note: The original COMSOL .mph model is not included because the fully solved time-dependent model is approximately 100 GB. Representative simulation outputs, model configuration, governing equations, and the complete academic report are provided to document the computational workflow.**
 ---
 
 ## Academic Context
