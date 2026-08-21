@@ -423,7 +423,7 @@ Tumor-on-Chip-Nanoparticle-Transport-COMSOL/
     ├── geometry.png
     ├── velocity_field.png
     └── concentration.png
-
+```
 ### `Tumor_on_Chip_Nanoparticle_Transport_Report.pdf`
 
 **Academic report containing the problem definition, governing equations, modeling assumptions, COMSOL implementation, results, interpretation, and comparison with the reference study.**
