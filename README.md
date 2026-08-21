@@ -63,6 +63,20 @@ Representative geometrical parameters are:
 
 ---
 
+### Model Geometry
+
+The two-dimensional tumor-on-a-chip model consists of a central tumor chamber surrounded by microchannels and micro-scale slits. The outer channels represent the vascular flow region, while the narrow slits provide pathways for nanoparticle transport toward the tumor chamber.
+
+<p align="center">
+  <img src="assets/geometry.PNG" width="700">
+</p>
+
+<p align="center">
+  <em>Two-dimensional geometry of the tumor-on-a-chip microfluidic model implemented in COMSOL Multiphysics.</em>
+</p>
+
+---
+
 ## Modeling Assumptions
 
 The numerical model uses several simplifying assumptions:
@@ -257,16 +271,31 @@ This behavior suggests that direct convective penetration into the tumor chamber
 
 ---
 
-## Time-Dependent Concentration Distribution
+<p align="center">
+  <img src="assets/velocity_field.PNG" width="700">
+</p>
 
-The transient Transport of Diluted Species simulation was used to follow the development of the nanoparticle concentration field over time.
+<p align="center">
+  <em>Steady-state velocity magnitude obtained from the stationary Laminar Flow simulation in COMSOL Multiphysics.</em>
+</p>
 
-The concentration initially propagates through the microchannels through convection.
+---
 
-As particles reach the regions surrounding the tumor chamber, concentration gradients across the narrow slits allow diffusive transport toward the central region.
+### Time-Dependent Nanoparticle Concentration
 
-Representative COMSOL concentration fields were evaluated at selected simulation times to examine the evolution of nanoparticle transport around the chamber.
+After obtaining the stationary velocity field, the nanoparticle concentration field was solved using the **Transport of Diluted Species** interface.
 
+The concentration initially propagates through the outer microchannels primarily through convection. As nanoparticles reach the regions surrounding the tumor chamber, concentration gradients across the narrow slits promote diffusive transport toward the central tumor region.
+
+<p align="center">
+  <img src="assets/concentration.PNG" width="700">
+</p>
+
+<p align="center">
+  <em>Representative time-dependent nanoparticle concentration distribution obtained from the COMSOL convection–diffusion simulation.</em>
+</p>
+
+The concentration field illustrates the progressive transport of nanoparticles around the tumor chamber. Since fluid velocity inside the tumor region is relatively low compared with the surrounding microchannels, transport through the slit regions becomes increasingly diffusion-controlled.
 ---
 
 ## Physical Interpretation
@@ -388,18 +417,18 @@ This project demonstrates experience with:
 Tumor-on-Chip-Nanoparticle-Transport-COMSOL/
 │
 ├── README.md
-└── Tumor_on_Chip_Nanoparticle_Transport_Report.pdf
-
-```
+├── Tumor_on_Chip_Nanoparticle_Transport_Report.pdf
+│
+└── assets/
+    ├── geometry.png
+    ├── velocity_field.png
+    └── concentration.png
 
 ### `Tumor_on_Chip_Nanoparticle_Transport_Report.pdf`
 
 Academic report containing the problem definition, governing equations, modeling assumptions, COMSOL implementation, results, interpretation, and comparison with the reference study.
 
-### `Tumor_on_Chip_Nanoparticle_Transport.mph`
-
-COMSOL Multiphysics model containing the geometry, physics definitions, boundary conditions, stationary flow study, and transient species-transport simulation.
-
+Note: The original COMSOL .mph model is not included because the fully solved time-dependent model is approximately 100 GB. Representative simulation outputs, model configuration, governing equations, and the complete academic report are provided to document the computational workflow.
 ---
 
 ## Academic Context
